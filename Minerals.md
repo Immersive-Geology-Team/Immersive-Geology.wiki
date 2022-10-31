@@ -1,5 +1,5 @@
 **Minerals** 
-*These will replace the default ores in game (configurable)*
+configurable)*
 * Anatase
 * Cuprite
 * Zircon
