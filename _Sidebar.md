@@ -1,0 +1,10 @@
+# Navigation
+* Materials
+   * Stones
+   * Minerals
+   * Metals
+   * Fluids
+   * Gasses
+* Items
+* Blocks
+* Machines
