@@ -1,4 +1,5 @@
 # Navigation
+* [Home](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/)
 * Materials
    * [Stones](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Stones)
    * [Minerals](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Minerals)
