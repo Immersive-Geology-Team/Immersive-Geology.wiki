@@ -1,10 +1,10 @@
 # Navigation
 * Materials
-   * Stones
-   * Minerals
-   * Metals
-   * Fluids
-   * Gasses
-* Items
-* Blocks
-* Machines
+   * [Stones](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Stones)
+   * [Minerals](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Minerals)
+   * [Metals](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Metals)
+   * [Fluids](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Liquids)
+   * [Gasses](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Gasses)
+* [Items](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Items)
+* [Blocks](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Blocks)
+* [Machines](https://github.com/Immersive-Geology-Team/Immersive-Geology/wiki/Machines)
