@@ -1,11 +1,11 @@
-<p align="center"><img src="https://github.com/Immersive-Geology-Team/Immersive-Geology/blob/1.14/logos/logo.png?raw=true"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Immersive-Geology-Team/Immersive-Geology/refs/heads/forge-1.20.1/.github/images/logo.png"></p>
 <hr>
-<blockquote>Immersive Geology is a mod for Minecraft 1.16<br />
-The mod requires Immersive Engineering for the appropriate Minecraft Version <br /></blockquote>
+Immersive Geology is a mod for Minecraft 1.16.5 and 1.20.1
+This wiki is under <strong>active construction</strong><br>
+<strong>Immersive Geology</strong> aims to make mining, resource processing and progression in minecraft more realistic, by using real world processes as a reference.<br/>
 
-**Immersive Geology** aims to make mining, resource processing and progression in minecraft more realistic, by using real world processes as a reference.<br />
 <br />
-**This mod is in development and not all features have been implemented**
+<strong>This mod is in development and not all features have been implemented</strong>
 <br />
 
 If you want to help us out, you can donate with Liberapay!
